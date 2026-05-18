@@ -63,7 +63,7 @@ display_rods() {
         max_height=$num_disks
     fi
 
-    echo "============================================================"
+    echo "-------------------------------------------------------------"
     for (( level = max_height; level >= 1; level-- )); do
         printf "|"
         for rod_letter in A B C; do
@@ -85,7 +85,7 @@ display_rods() {
         done
         echo ""
     done
-    echo "============================================================"
+    echo "-------------------------------------------------------------"
     printf "    %-17s %-17s %-17s\n" "Rod A" "Rod B" "Rod C"
 }
 
@@ -113,14 +113,14 @@ verify_solution() {
     esac
 
     echo ""
-    echo "============================================================"
+    echo "-------------------------------------------------------------"
     if (( final_count == num_disks )); then
         echo "SUCCESS! Solved in $move_count moves."
         echo "All $num_disks disks are now on Rod $destination."
     else
         echo "ERROR: Expected $num_disks disks on Rod $destination, found $final_count"
     fi
-    echo "============================================================"
+    echo "-------------------------------------------------------------"
 }
 
 main() {
